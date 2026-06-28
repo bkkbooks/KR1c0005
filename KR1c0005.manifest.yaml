@@ -1,0 +1,64 @@
+canonical_identifier: bkk:krp/KR1c0005/v1
+canonical_location: https://kanripo.org/bkk/KR1c0005/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 毛詩草木鳥獸蟲魚疏
+  date: '2015-08-24 22:04:17.263920'
+  source:
+    repository: kanripo
+    path: KR1c0005
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR1c0005_000.yaml, hash: 'sha256:adfc9c501dc5e5e06d046bd976721b0be43024e7e27934a232bdca70594f8671'}
+  - {seq: 1, filename: KR1c0005_001.yaml, hash: 'sha256:ca1e7ac3293a807ee60e4d0cda04f092512e733b4f8c5f2b40b4069d359d9c38'}
+  - {seq: 2, filename: KR1c0005_002.yaml, hash: 'sha256:58363f50fc917dc5e1bee64cac53efee37822ac024a7c71655973600c1326590'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR1c0005_000.markers.yaml, hash: 'sha256:431d59ee50541888904869337df3c3a4a38e3ef8458222809a0b304e1cc0d2da'}
+  - {seq: 1, role: markers, filename: assets/KR1c0005_001.markers.yaml, hash: 'sha256:8cd67e0958807c84803914c501f43d818a34fac2dd95f9575c4976a252dfc8af'}
+  - {seq: 2, role: markers, filename: assets/KR1c0005_002.markers.yaml, hash: 'sha256:a1efe06bce9e7d01572ae32279353497201cadc20b2ce84389013fcdd0aa3ed9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR1c0005_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 585
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR1c0005_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 4278
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR1c0005_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 4350
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:0b11426f42456ae7b1b3298b4126fae597b0ead984d1efd88534ee7a49571ccb
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
